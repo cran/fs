@@ -20,19 +20,20 @@ Useful links:
 
 }
 \author{
-\strong{Maintainer}: Gábor Csárdi \email{csardi.gabor@gmail.com}
+\strong{Maintainer}: Jeroen Ooms \email{jeroenooms@gmail.com}
 
 Authors:
 \itemize{
   \item Jim Hester
-  \item Hadley Wickham \email{hadley@posit.co}
+  \item Hadley Wickham
+  \item Gábor Csárdi
 }
 
 Other contributors:
 \itemize{
   \item libuv project contributors (libuv library) [copyright holder]
   \item Joyent, Inc. and other Node contributors (libuv library) [copyright holder]
-  \item Posit Software, PBC [copyright holder, funder]
+  \item Posit Software, PBC (\href{https://ror.org/03wc8by49}{ROR}) [copyright holder, funder]
 }
 
 }
