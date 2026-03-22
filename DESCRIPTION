@@ -1,6 +1,6 @@
 Package: fs
 Title: Cross-Platform File System Operations Based on 'libuv'
-Version: 1.6.7
+Version: 2.0.0
 Authors@R: c(
     person("Jim", "Hester", role = "aut"),
     person("Hadley", "Wickham", role = "aut"),
@@ -23,7 +23,9 @@ Imports: methods
 Suggests: covr, crayon, knitr, pillar (>= 1.0.0), rmarkdown, spelling,
         testthat (>= 3.0.0), tibble (>= 1.1.0), vctrs (>= 0.3.0), withr
 VignetteBuilder: knitr
-ByteCompile: true
+SystemRequirements: libuv: libuv-devel (rpm) or libuv1-dev (deb).
+        Alternatively to build the vendored libuv 'cmake' is required.
+        GNU make.
 Config/Needs/website: tidyverse/tidytemplate
 Config/testthat/edition: 3
 Config/usethis/last-upkeep: 2025-04-23
@@ -31,9 +33,8 @@ Copyright: file COPYRIGHTS
 Encoding: UTF-8
 Language: en-US
 RoxygenNote: 7.3.3
-SystemRequirements: GNU make
 NeedsCompilation: yes
-Packaged: 2026-03-05 19:41:13 UTC; jeroen
+Packaged: 2026-03-21 21:56:58 UTC; jeroen
 Author: Jim Hester [aut],
   Hadley Wickham [aut],
   Gábor Csárdi [aut],
@@ -43,4 +44,4 @@ Author: Jim Hester [aut],
   Posit Software, PBC [cph, fnd] (ROR: <https://ror.org/03wc8by49>)
 Maintainer: Jeroen Ooms <jeroenooms@gmail.com>
 Repository: CRAN
-Date/Publication: 2026-03-06 09:00:03 UTC
+Date/Publication: 2026-03-22 06:10:17 UTC
