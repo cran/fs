@@ -1,7 +1,7 @@
-d385eee856a01a0042643ebdf15ec24b *DESCRIPTION
+11a43ade9ad39a1635d49f7e8ca7c9bd *DESCRIPTION
 80b556cce23bacf71d9c8977e00d924d *LICENSE
 8e0e8e653662d878187e3e83a1e8c378 *NAMESPACE
-38d99701296521582c938ea1a431da4b *NEWS.md
+389eb977397626960076fbb31d68e7f1 *NEWS.md
 27dbb498c00245931064f5bfacb086a3 *R/access.R
 bf38898dfbddb29e37ce0c36a4612faa *R/copy.R
 1e658846bf38f59d9630a886fa7f4638 *R/create.R
@@ -26,13 +26,13 @@ b6274461b14c4b947e508330b4bb31d2 *R/utils.R
 ed6fd81cda9ea020919809665c802de3 *R/zzz.R
 83af37c2770dc614eba9bfaef6e994c6 *README.md
 2031ecece9a617bf8e4cbd609074feb4 *build/vignette.rds
-bc7baead3b6080f04dc81efd2fe1ff39 *cleanup
-46eb3c38e738f68a48b5ecdefb58148a *configure
+9fa3ef569f05957a27ddafc05b3ea812 *cleanup
+08c36a2b2dc49b70172fcdb16a2b5b6a *configure
 850ce67aeafb4c93a45579e70657e209 *inst/COPYRIGHTS
 415ffb8f30d8a432e97c1dfe7b9b2755 *inst/WORDLIST
 ca78ea2b731dc25b7695c582ece4144c *inst/doc/function-comparisons.R
-f9cabebb2def040feb6543291dd8fae3 *inst/doc/function-comparisons.Rmd
-d40e01ccb42b7503d6b6cdbced98cb66 *inst/doc/function-comparisons.html
+882063fb4254ec25502fec30977ebff5 *inst/doc/function-comparisons.Rmd
+22d13a937545a1e72ef8d971696b87f2 *inst/doc/function-comparisons.html
 89f21da1170e70fdbe30083996caf1fc *man/copy.Rd
 3ddc19b34d1fa636adff3494fa9e2138 *man/create.Rd
 92b18fbda166a7709d4dd3a97c49487f *man/delete.Rd
@@ -123,4 +123,4 @@ f81093be9980c40bd390ed93ae1a9d63 *tests/testthat/test-temp.R
 30b26fd1cd3f7216159dfda4e7a4fe84 *tests/testthat/test-tree.R
 b56638001799d5a56cd3a971ba0e8cfd *tests/testthat/test-utils.R
 fc5065a74649e94ea84a06beb8a7e42f *tools/libuv-v1.52.0.tar.gz
-f9cabebb2def040feb6543291dd8fae3 *vignettes/function-comparisons.Rmd
+882063fb4254ec25502fec30977ebff5 *vignettes/function-comparisons.Rmd
