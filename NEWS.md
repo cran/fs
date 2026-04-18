@@ -1,3 +1,12 @@
+# fs 2.1.0
+
+* Also prefer system libuv on Ubuntu Linux
+
+* fs now works with libuv from r-wasm for webr
+
+* On CRAN MacOS we can use the new local static libuv from the 'recipe': 
+  https://github.com/R-macos/recipes/pull/87
+
 # fs 2.0.1
 
 * Fix bug in finding system version of libuv, now actually works :)

@@ -1,7 +1,7 @@
-11a43ade9ad39a1635d49f7e8ca7c9bd *DESCRIPTION
+65f7b1a13df5076c2402f5284cc26c76 *DESCRIPTION
 80b556cce23bacf71d9c8977e00d924d *LICENSE
 8e0e8e653662d878187e3e83a1e8c378 *NAMESPACE
-389eb977397626960076fbb31d68e7f1 *NEWS.md
+0766324e02f4930e8ac2fa9ea31913eb *NEWS.md
 27dbb498c00245931064f5bfacb086a3 *R/access.R
 bf38898dfbddb29e37ce0c36a4612faa *R/copy.R
 1e658846bf38f59d9630a886fa7f4638 *R/create.R
@@ -27,9 +27,9 @@ ed6fd81cda9ea020919809665c802de3 *R/zzz.R
 83af37c2770dc614eba9bfaef6e994c6 *README.md
 2031ecece9a617bf8e4cbd609074feb4 *build/vignette.rds
 9fa3ef569f05957a27ddafc05b3ea812 *cleanup
-08c36a2b2dc49b70172fcdb16a2b5b6a *configure
+1befcfa66d2adad965898f53ff8ac0be *configure
 850ce67aeafb4c93a45579e70657e209 *inst/COPYRIGHTS
-415ffb8f30d8a432e97c1dfe7b9b2755 *inst/WORDLIST
+ac84918f4b790fd985394f60b6336e8e *inst/WORDLIST
 ca78ea2b731dc25b7695c582ece4144c *inst/doc/function-comparisons.R
 882063fb4254ec25502fec30977ebff5 *inst/doc/function-comparisons.Rmd
 22d13a937545a1e72ef8d971696b87f2 *inst/doc/function-comparisons.html
